@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f8;
+    color: #333;
+}
+
+header {
+    background: #0a5c36;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.intro {
+    padding: 30px;
+    text-align: center;
+    background-color:white;
+}
+
+.login, .pricing, .admin, .services-link, .services {
+    padding: 20px;
+    text-align: center;
+
+}
+
+.login input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 80%;
+}
+
+button {
+    padding: 10px 20px;
+    background: #0a5c36;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    width: 150px;
+    border-radius: 6px;
+}
+
+.admin a, .services-link a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.pricing{
+    background-color: blue;
+}
+.admin{
+    background-color:#25D366;
+}
+.card{
+    background-color: aqua;
+}
+.login{
+    background-color: rgba(210, 105, 30, 0.527);
+}
+
+.services{
+    background-color:rgba(43, 144, 226, 0.767);
+}
+.btn-retour{
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: blue;
+    color: #ddd;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.btn-retour{
+    background-color: rgba(0, 0, 139, 0.219);
+    text-decoration: none;
+}
+
